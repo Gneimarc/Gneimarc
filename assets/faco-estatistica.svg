@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="190" viewBox="0 0 580 190" role="img" aria-label="Risco quantificado">
+  <rect width="580" height="190" rx="14" fill="#0d1626" stroke="#1e3a5f"/>
+  <rect width="6" height="190" rx="3" fill="#2f7bff"/>
+  <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
+    <text x="34" y="40" font-size="15" font-weight="700" letter-spacing="2" fill="#22d3ee">ESTATÍSTICA APLICADA</text>
+    <text x="34" y="76" font-size="27" font-weight="700" fill="#e6eefc">Risco quantificado</text>
+    <text x="34" y="112" font-size="19" fill="#93a7c4"><tspan x="34" dy="0">Modelos, testes e intervalos de confiança para</tspan><tspan x="34" dy="27">transformar dado bruto em decisão defensável.</tspan></text>
+    <text x="34" y="168" font-size="16" fill="#7db4ff">Python · Streamlit · KPIs · validação de dados</text>
+  </g>
+</svg>

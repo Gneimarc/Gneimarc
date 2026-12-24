@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Glaube Neimar Carneiro — Físico e Analista de Dados">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0" stop-color="#070d1a"/><stop offset="0.55" stop-color="#0a1730"/><stop offset="1" stop-color="#123a7d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.88" cy="0.15" r="0.55">
+      <stop offset="0" stop-color="#2f7bff" stop-opacity="0.55"/><stop offset="1" stop-color="#2f7bff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6eefc"/><stop offset="0.55" stop-color="#7db4ff"/><stop offset="1" stop-color="#1d5fe0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#glow)"/>
+  <g stroke="#2f7bff" stroke-opacity="0.18">
+    <line x1="760" y1="0" x2="600" y2="340"/><line x1="824" y1="0" x2="664" y2="340"/><line x1="888" y1="0" x2="728" y2="340"/><line x1="952" y1="0" x2="792" y2="340"/><line x1="1016" y1="0" x2="856" y2="340"/><line x1="1080" y1="0" x2="920" y2="340"/><line x1="1144" y1="0" x2="984" y2="340"/><line x1="1208" y1="0" x2="1048" y2="340"/><line x1="1272" y1="0" x2="1112" y2="340"/><line x1="1336" y1="0" x2="1176" y2="340"/><line x1="1400" y1="0" x2="1240" y2="340"/>
+  </g>
+  <g fill="none" stroke="#22d3ee" stroke-opacity="0.5">
+    <circle cx="1055" cy="255" r="52"/><circle cx="1055" cy="255" r="34" stroke-opacity="0.35"/>
+    <line x1="1055" y1="185" x2="1055" y2="325"/><line x1="985" y1="255" x2="1125" y2="255"/>
+  </g>
+  <circle cx="1055" cy="255" r="4" fill="#22d3ee"/>
+  <!-- monograma GN próprio -->
+  <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="800">
+    <text x="64" y="205" font-size="118" fill="url(#mark)" letter-spacing="-6">GN</text>
+    <rect x="68" y="228" width="150" height="6" rx="3" fill="#22d3ee"/>
+  </g>
+  <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
+    <text x="292" y="128" font-size="54" font-weight="700" fill="#e6eefc">Glaube Neimar Carneiro</text>
+    <text x="294" y="168" font-size="27" font-weight="600" fill="#22d3ee">Físico · Analista de Dados · Fundador da Neuravex</text>
+    <text x="294" y="212" font-size="21" fill="#93a7c4">Estatística, BI e metrologia para decidir com número medido —</text>
+    <text x="294" y="242" font-size="21" fill="#93a7c4">não com achismo.</text>
+    <text x="294" y="292" font-size="18" fill="#c9d9f2">📍 Curitiba/PR, Brasil&#160;&#160;·&#160;&#160;SQL · Python · Power BI · Estatística Aplicada</text>
+  </g>
+</svg>
