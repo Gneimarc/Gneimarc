@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="222" viewBox="0 0 580 222" role="img" aria-label="Medição com incerteza">
-  <rect width="580" height="222" rx="14" fill="#0d1626" stroke="#1e3a5f"/>
-  <rect width="6" height="222" rx="3" fill="#2f7bff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="260" viewBox="0 0 580 260" role="img" aria-label="Medição com incerteza">
+  <rect width="580" height="260" rx="14" fill="#0d1626" stroke="#1e3a5f"/>
+  <rect width="6" height="260" rx="3" fill="#2f7bff"/>
   <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
     <text x="34" y="40" font-size="15" font-weight="700" letter-spacing="2" fill="#22d3ee">METROLOGIA E QUALIDADE</text>
     <text x="34" y="76" font-size="27" font-weight="700" fill="#e6eefc">Medição com incerteza</text>
     <text x="34" y="112" font-size="19" fill="#93a7c4"><tspan x="34" dy="0">Orçamento de incerteza GUM, Monte Carlo, CEP,</tspan><tspan x="34" dy="27">Cp/Cpk e conformidade com risco declarado.</tspan></text>
-    <text x="34" y="200" font-size="16" fill="#7db4ff">Calibração · Gage R&amp;R · ILAC-G8 · auditoria</text>
+    <text x="34" y="230" font-size="16" fill="#7db4ff">Calibração · Gage R&amp;R · ILAC-G8 · auditoria</text>
   </g>
 </svg>
